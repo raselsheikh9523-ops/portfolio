@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raselsheikh9523-ops.github.io/portfolio/sitemap.xml
