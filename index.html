@@ -2,346 +2,157 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rasel Sheikh — Website &amp; Dashboard Builder for Small Businesses</title>
-<meta name="description" content="I build modern, mobile-friendly websites, admin dashboards and OTT streaming sites for small businesses. Based in Saudi Arabia. Websites from $80 on Fiverr.">
-<link rel="canonical" href="https://raselsheikh9523-ops.github.io/portfolio/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Rasel Sheikh — Website &amp; Dashboard Builder">
-<meta property="og:description" content="Modern websites, admin dashboards and OTT streaming sites for small businesses. See my live project CineFlix.">
-<meta property="og:url" content="https://raselsheikh9523-ops.github.io/portfolio/">
-<meta property="og:image" content="https://raselsheikh9523-ops.github.io/portfolio/assets/og-image.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f14'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='36' font-weight='bold' fill='%232dd4bf' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Rasel Sheikh","jobTitle":"Website and Dashboard Builder for Small Businesses","address":{"@type":"PostalAddress","addressCountry":"SA"},"email":"raselsheikh9523@gmail.com","sameAs":["https://www.fiverr.com/s/p3l2DB8","https://www.linkedin.com/in/rasel-sheikh-8b3915456"]}
-</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MD RASEL SHEIKH — Website, Dashboard & Landing Page Builder</title>
+<meta name="description" content="I build modern responsive websites, custom admin dashboards and high-converting landing pages for small businesses. Mobile-friendly, fast loading, WhatsApp contact button.">
 <style>
-:root{--bg:#0b0f14;--card:#131a22;--card2:#18222d;--text:#eef3f7;--muted:#a7b4c0;--accent:#2dd4bf;--accent-dark:#0f766e;--border:#24313f;--radius:16px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;font-size:17px}
-img{max-width:100%;display:block}
-a{color:var(--accent)}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#070b16;--card:#0e1526;--line:#1c2742;--txt:#eef2ff;--mut:#9aa7c7;--acc:#ffb020;--acc2:#ff7a18;--grn:#22c55e}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+a{color:inherit;text-decoration:none}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;background:rgba(11,15,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);z-index:10}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
-.logo{font-weight:800;font-size:20px;color:var(--text);text-decoration:none}
-.logo span{color:var(--accent)}
-.nav-links{display:flex;gap:18px}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:15px;padding:8px 2px}
-.nav-links a:hover{color:var(--text)}
-@media(max-width:640px){.nav-links a.hide-sm{display:none}}
-section{padding:56px 0}
-.hero{padding:64px 0 48px}
-.hero-grid{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
-@media(min-width:820px){.hero-grid{grid-template-columns:1.4fr .8fr}}
-.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px;margin-bottom:12px}
-h1{font-size:40px;line-height:1.15;margin-bottom:14px}
-@media(min-width:820px){h1{font-size:54px}}
-h2{font-size:30px;margin-bottom:10px}
-h3{font-size:20px;margin-bottom:8px}
-.lead{color:var(--muted);font-size:19px;margin-bottom:26px;max-width:620px}
-.sub{color:var(--muted);margin-bottom:30px;max-width:680px}
-.btn{display:inline-block;padding:15px 26px;border-radius:12px;font-weight:700;text-decoration:none;font-size:17px;min-height:54px}
-.btn-primary{background:var(--accent);color:#04211d}
-.btn-primary:hover{background:#5eead4}
-.btn-ghost{border:1px solid var(--border);color:var(--text);margin-left:10px}
-.btn-ghost:hover{border-color:var(--accent)}
-@media(max-width:480px){.btn{display:block;text-align:center;margin:0 0 12px}.btn-ghost{margin-left:0}}
-.hero-photo{width:min(320px,80vw);aspect-ratio:1;object-fit:cover;border-radius:24px;border:2px solid var(--border);margin:0 auto}
-.hero-facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.fact{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:8px 16px;font-size:14px;color:var(--muted)}
-.fact b{color:var(--text)}
-.grid{display:grid;grid-template-columns:1fr;gap:20px}
-@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:1fr 1fr 1fr}}
-.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px}
-.card p{color:var(--muted)}
-.price{font-size:26px;font-weight:800;color:var(--accent);margin:12px 0 4px}
-.price small{font-size:14px;color:var(--muted);font-weight:400}
-.tag{display:inline-block;background:rgba(45,212,191,.12);color:var(--accent);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:700;margin-bottom:12px}
-.project-img{border-radius:12px;border:1px solid var(--border);margin-bottom:18px;width:100%}
-.feat{list-style:none;margin:14px 0}
-.feat li{color:var(--muted);padding:4px 0 4px 26px;position:relative}
-.feat li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
-.mock{background:linear-gradient(160deg,#123332,#0b0f14);border:1px solid var(--border);border-radius:12px;padding:22px;margin-bottom:18px;min-height:190px}
-.mock .bar{height:10px;border-radius:5px;background:#2a3a48;margin-bottom:12px}
-.mock .bar.short{width:55%}
-.mock .play{width:54px;height:54px;border-radius:50%;background:var(--accent);color:#04211d;display:flex;align-items:center;justify-content:center;font-size:22px;margin:14px 0}
-.mock .row{display:flex;gap:10px}
-.mock .chip{flex:1;background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:10px;font-size:13px;color:var(--muted);text-align:center}
-.skills{display:flex;flex-wrap:wrap;gap:10px}
-.skill{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:9px 18px;font-size:15px}
-.steps{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:step}
-@media(min-width:820px){.steps{grid-template-columns:repeat(5,1fr)}}
-.step{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px}
-.step .num{width:36px;height:36px;border-radius:50%;background:var(--accent);color:#04211d;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
-.step p{color:var(--muted);font-size:15px}
-.pkg{position:relative}
-.pkg.pop{border-color:var(--accent)}
-.pkg .pop-tag{position:absolute;top:-13px;left:22px;background:var(--accent);color:#04211d;font-size:13px;font-weight:800;padding:3px 14px;border-radius:999px}
-details{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 22px;margin-bottom:12px}
-summary{font-weight:700;cursor:pointer;padding:4px 0}
-details p{color:var(--muted);margin-top:10px}
-.cta{background:linear-gradient(150deg,#0f2e2a,#131a22);border:1px solid var(--accent-dark);border-radius:20px;padding:40px 28px;text-align:center}
-.cta p{color:var(--muted);margin-bottom:26px}
-footer{border-top:1px solid var(--border);padding:32px 0;color:var(--muted);font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
-.alt{background:#0e141b;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+header{position:sticky;top:0;background:rgba(7,11,22,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{font-weight:800;font-size:20px}.logo span{color:var(--acc)}
+.nav a.btn{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#111;padding:9px 18px;border-radius:999px;font-weight:700;font-size:14px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;padding:56px 0 44px}
+.badge{display:inline-block;background:#13203c;border:1px solid var(--line);color:#bcd0ff;padding:5px 14px;border-radius:999px;font-size:13px;margin-bottom:16px}
+h1{font-size:42px;line-height:1.15;margin-bottom:14px}
+h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);font-size:17px;margin-bottom:24px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.cta a{padding:13px 24px;border-radius:12px;font-weight:700}
+.cta .p{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#111}
+.cta .s{border:1px solid var(--line);background:var(--card)}
+.hero img{width:100%;border-radius:20px;border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.stat b{font-size:24px;color:var(--acc);display:block}
+.stat span{color:var(--mut);font-size:13px}
+section{padding:44px 0}
+h2{font-size:30px;margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.card img{width:100%;display:block;aspect-ratio:5/3;object-fit:cover}
+.card .in{padding:20px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px;margin-bottom:14px}
+.price{font-weight:800;color:var(--acc);font-size:18px}
+.card a.go{display:inline-block;margin-top:12px;background:#13203c;border:1px solid var(--line);padding:9px 16px;border-radius:10px;font-weight:600;font-size:14px}
+ul.tick{list-style:none}
+ul.tick li{padding:7px 0 7px 30px;position:relative;color:var(--mut)}
+ul.tick li:before{content:"✓";position:absolute;left:0;color:var(--grn);font-weight:800}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{color:var(--mut);margin-top:8px}
+.contact{background:linear-gradient(135deg,#13203c,#0e1526);border:1px solid var(--line);border-radius:22px;padding:36px;text-align:center}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-size:14px;text-align:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr}h1{font-size:32px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a class="logo" href="#">Rasel<span>.</span></a>
-    <nav class="nav-links">
-      <a href="#services" class="hide-sm">Services</a>
-      <a href="#work">My Work</a>
-      <a href="#packages" class="hide-sm">Packages</a>
-      <a href="#faq" class="hide-sm">FAQ</a>
-      <a href="https://www.fiverr.com/s/p3l2DB8" target="_blank" rel="noopener"><b>Order on Fiverr</b></a>
-    </nav>
-  </div>
-</header>
+<header><div class="wrap nav">
+<div class="logo">MD RASEL <span>SHEIKH</span></div>
+<a class="btn" href="https://www.fiverr.com/raselwebstudio6" target="_blank" rel="noopener">Hire me on Fiverr</a>
+</div></header>
 
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <p class="eyebrow">Hello, I am Rasel Sheikh</p>
-      <h1>Website &amp; Dashboard Builder for Small Businesses</h1>
-      <p class="lead">I build modern, mobile-friendly websites, admin dashboards and streaming (OTT) sites — clean design, fast loading, and easy to manage. Based in Saudi Arabia, working with clients online.</p>
-      <a class="btn btn-primary" href="https://www.fiverr.com/s/p3l2DB8" target="_blank" rel="noopener">Order on Fiverr</a>
-      <a class="btn btn-ghost" href="#work">View my work</a>
-      <div class="hero-facts">
-        <span class="fact"><b>1 year</b> building websites &amp; dashboards</span>
-        <span class="fact">Live project: <b>CineFlix</b></span>
-        <span class="fact">Websites from <b>$80</b></span>
-      </div>
-    </div>
-    <img class="hero-photo" src="assets/rasel.jpg" alt="Rasel Sheikh" width="480" height="480">
-  </div>
-</section>
+<div class="wrap">
+<div class="hero">
+<div>
+<span class="badge">● Available for new projects</span>
+<h1>I build websites that turn visitors into <span>customers</span></h1>
+<p>Hi, I'm MD RASEL SHEIKH — a website and dashboard builder for small businesses. Modern, fast, mobile-friendly websites, admin dashboards and landing pages with WhatsApp contact buttons, contact forms and checkout pages.</p>
+<div class="cta">
+<a class="p" href="#services">See my services</a>
+<a class="s" href="https://www.linkedin.com/in/rasel-sheikh-8b3915456" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+<img src="assets/rasel.jpg" alt="MD RASEL SHEIKH">
+</div>
 
-<section id="services" class="alt">
-  <div class="wrap">
-    <h2>What I can build for you</h2>
-    <p class="sub">Simple, honest pricing. Every project is mobile-friendly and tested on a real phone before delivery.</p>
-    <div class="grid grid-3">
-      <div class="card">
-        <span class="tag">Most popular</span>
-        <h3>Small Business Website</h3>
-        <p>A modern website for your shop, restaurant, salon or service business — home, about, services, gallery and contact, with WhatsApp/call buttons.</p>
-        <p class="price">$80 <small>starting price</small></p>
-        <a href="#packages">See packages →</a>
-      </div>
-      <div class="card">
-        <span class="tag">Web app</span>
-        <h3>Admin Dashboard</h3>
-        <p>A private dashboard to manage your business data — secure login, add/edit/search records, charts and reports, user roles.</p>
-        <p class="price">$120 <small>starting price</small></p>
-        <a href="https://www.fiverr.com/s/p3l2DB8" target="_blank" rel="noopener">Message me on Fiverr →</a>
-      </div>
-      <div class="card">
-        <span class="tag">Streaming</span>
-        <h3>OTT / Streaming Website</h3>
-        <p>A Netflix-style site with live TV, movies &amp; series, user accounts, free/premium plans and an admin panel. Legal or licensed content only.</p>
-        <p class="price">$150 <small>starting price</small></p>
-        <a href="#work">See CineFlix, my live example →</a>
-      </div>
-    </div>
-  </div>
-</section>
+<div class="stats">
+<div class="stat"><b>3</b><span>Services on Fiverr</span></div>
+<div class="stat"><b>$80</b><span>Starting price</span></div>
+<div class="stat"><b>100%</b><span>Mobile-friendly</span></div>
+</div>
 
-<section id="work">
-  <div class="wrap">
-    <h2>My work</h2>
-    <p class="sub">These are my own projects, built and running today — so you can check the real quality before you order. I am new on Fiverr and building my first client reviews, so I price fairly and work carefully.</p>
-    <div class="grid">
-      <div class="card">
-        <span class="tag">Live project — my own platform</span>
-        <img class="project-img" src="assets/cineflix.jpg" alt="CineFlix — live TV, movies and sports" loading="lazy">
-        <h3>CineFlix — OTT Streaming Platform</h3>
-        <p>A full Netflix-style streaming platform I built and run myself on my own server.</p>
-        <ul class="feat">
-          <li>69 live TV channels, movies &amp; dramas</li>
-          <li>Sports schedule with live scores and points tables</li>
-          <li>Free &amp; premium plans, user accounts</li>
-          <li>Admin panel, support bot &amp; support tickets</li>
-          <li>Installs on phone like an app (PWA), share buttons</li>
-        </ul>
-        <a class="btn btn-primary" href="https://cineflix-jade-eta.vercel.app" target="_blank" rel="noopener">Open CineFlix live</a>
-      </div>
-      <div class="card">
-        <span class="tag">My own project — in development</span>
-        <div class="mock" aria-hidden="true">
-          <div class="bar short"></div>
-          <div class="play">▶</div>
-          <div class="bar"></div>
-          <div class="bar short"></div>
-          <div class="row"><span class="chip">Favorites</span><span class="chip">Playlists</span><span class="chip">Queue</span></div>
-        </div>
-        <h3>Music App — Legal Audio Player</h3>
-        <p>An audio-only music app I am building for the Google Play Store, using only legal music sources.</p>
-        <ul class="feat">
-          <li>Full songs from independent artists (Audius)</li>
-          <li>30-second previews for popular songs, clearly labelled</li>
-          <li>Play your own music files from your phone</li>
-          <li>Favorites, playlists and play queue</li>
-        </ul>
-        <p>Built the legal way — no pirated music, so it can be published safely.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Service capability</span>
-        <h3>Admin Dashboards &amp; Web Apps</h3>
-        <p>Custom dashboards like the one that runs CineFlix behind the scenes.</p>
-        <ul class="feat">
-          <li>Secure login and user roles</li>
-          <li>Add, edit, search and manage your data</li>
-          <li>Charts, reports and simple statistics</li>
-          <li>Works on phone and computer</li>
-        </ul>
-        <p class="price">$120 <small>starting price</small></p>
-      </div>
-      <div class="card">
-        <span class="tag">Service capability</span>
-        <h3>Business Websites</h3>
-        <p>Fast, clean websites that make a small business look professional and bring in calls and messages.</p>
-        <ul class="feat">
-          <li>Mobile-first responsive design</li>
-          <li>Basic SEO so Google can find you</li>
-          <li>Contact form, map and WhatsApp button</li>
-          <li>Revisions included in every package</li>
-        </ul>
-        <p class="price">$80 <small>starting price</small></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <h2>Skills</h2>
-    <p class="sub">Tools I use every day to build and run real products.</p>
-    <div class="skills">
-      <span class="skill">Website Development</span>
-      <span class="skill">Responsive Design</span>
-      <span class="skill">Landing Pages</span>
-      <span class="skill">Dashboards</span>
-      <span class="skill">Web Applications</span>
-      <span class="skill">Live Streaming</span>
-      <span class="skill">HTML</span>
-      <span class="skill">CSS</span>
-      <span class="skill">JavaScript</span>
-      <span class="skill">React</span>
-      <span class="skill">Node.js</span>
-      <span class="skill">PostgreSQL</span>
-    </div>
-    <p class="sub" style="margin-top:22px">Languages: Bengali (native), English (basic — I reply clearly and keep everything in writing, so nothing is misunderstood).</p>
-  </div>
+<section id="services">
+<h2>My Services</h2>
+<p class="sub">Clear packages, honest prices. Message me before ordering so we can confirm the right package for your business.</p>
+<div class="grid">
+<div class="card">
+<img src="assets/website.jpg" alt="Small business website">
+<div class="in">
+<h3>Small Business Website</h3>
+<p>Modern responsive website with home, services, gallery, FAQ, contact form, map and WhatsApp button.</p>
+<span class="price">From $80</span><br>
+<a class="go" href="https://www.fiverr.com/s/p3l2DB8" target="_blank" rel="noopener">View on Fiverr →</a>
+</div></div>
+<div class="card">
+<img src="assets/dashboard.jpg" alt="Admin dashboard">
+<div class="in">
+<h3>Admin Dashboard & Web App</h3>
+<p>Manage customers, products, orders and bookings with tables, search, filters, charts, login and user roles.</p>
+<span class="price">From $120</span><br>
+<a class="go" href="http://www.fiverr.com/s/odQ0RKA" target="_blank" rel="noopener">View on Fiverr →</a>
+</div></div>
+<div class="card">
+<img src="assets/landing.jpg" alt="Landing page">
+<div class="in">
+<h3>High-Converting Landing Page</h3>
+<p>One-page sales page with strong headline, benefits, reviews, FAQ, WhatsApp button and checkout page.</p>
+<span class="price">From $80</span><br>
+<a class="go" href="http://www.fiverr.com/s/61XWlWP" target="_blank" rel="noopener">View on Fiverr →</a>
+</div></div>
+</div>
 </section>
 
 <section>
-  <div class="wrap">
-    <h2>How we will work together</h2>
-    <p class="sub">A simple process, with updates at every step.</p>
-    <div class="steps">
-      <div class="step"><div class="num">1</div><h3>Discuss</h3><p>You tell me about your business and what you need. I confirm price and time before you order.</p></div>
-      <div class="step"><div class="num">2</div><h3>Design</h3><p>I design the look — colours, layout and pages — based on examples you like.</p></div>
-      <div class="step"><div class="num">3</div><h3>Build</h3><p>I build the site and share progress, so you can check it on your phone.</p></div>
-      <div class="step"><div class="num">4</div><h3>Revise</h3><p>You review everything and I make the changes included in your package.</p></div>
-      <div class="step"><div class="num">5</div><h3>Deliver</h3><p>Your site goes live, and I explain how to update the main content.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="packages" class="alt">
-  <div class="wrap">
-    <h2>Website packages on Fiverr</h2>
-    <p class="sub">Order safely through Fiverr — payment is protected until you approve the delivery.</p>
-    <div class="grid grid-3">
-      <div class="card pkg">
-        <h3>Basic</h3>
-        <p class="price">$80</p>
-        <ul class="feat">
-          <li>1-page website</li>
-          <li>Mobile-friendly design</li>
-          <li>Delivery in 5 days</li>
-          <li>Revisions included</li>
-        </ul>
-        <a class="btn btn-ghost" href="https://www.fiverr.com/s/p3l2DB8" target="_blank" rel="noopener">Order Basic</a>
-      </div>
-      <div class="card pkg pop">
-        <span class="pop-tag">Popular</span>
-        <h3>Standard</h3>
-        <p class="price">$120</p>
-        <ul class="feat">
-          <li>5-page website</li>
-          <li>Mobile-friendly design</li>
-          <li>Delivery in 7 days</li>
-          <li>Revisions included</li>
-        </ul>
-        <a class="btn btn-primary" href="https://www.fiverr.com/s/p3l2DB8" target="_blank" rel="noopener">Order Standard</a>
-      </div>
-      <div class="card pkg">
-        <h3>Premium</h3>
-        <p class="price">$250</p>
-        <ul class="feat">
-          <li>10-page website</li>
-          <li>Mobile-friendly design</li>
-          <li>Delivery in 14 days</li>
-          <li>Revisions included</li>
-        </ul>
-        <a class="btn btn-ghost" href="https://www.fiverr.com/s/p3l2DB8" target="_blank" rel="noopener">Order Premium</a>
-      </div>
-    </div>
-    <p class="sub" style="margin-top:22px">Need a dashboard or streaming site instead? Message me on Fiverr and I will send a custom offer — dashboards from $120, OTT sites from $150.</p>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
-    <h2>Common questions</h2>
-    <p class="sub">Honest answers, before you order.</p>
-    <details>
-      <summary>Are domain and hosting included in the price?</summary>
-      <p>No — the package price is for building the website. A domain name (about $10–15/year) and hosting are separate, and they stay in your name so you fully own them. I will guide you to buy the right ones, or help you use hosting you already have.</p>
-    </details>
-    <details>
-      <summary>What do you need from me to start?</summary>
-      <p>Your business name and logo (if you have one), the text and photos for the site, colours you like, an example website you like, and the contact details to show. If you do not have everything ready, tell me — I will help you prepare it.</p>
-    </details>
-    <details>
-      <summary>Can I ask for changes?</summary>
-      <p>Yes. Revisions are included in every package. I share the site during the build so you can check it on your phone, and I fix what you ask within the package scope. Extra features outside the package can be added with a custom offer.</p>
-    </details>
-    <details>
-      <summary>For a streaming (OTT) site, what content can I use?</summary>
-      <p>Only content you own the rights to, or content that is legally free to stream. I do not build sites with pirated movies or restreamed pay channels — that protects your site and your accounts from being shut down.</p>
-    </details>
-    <details>
-      <summary>How do we communicate?</summary>
-      <p>Through Fiverr messages, in writing, so everything is clear. My English is basic, so I write short and clear messages and confirm price, scope and delivery time before starting — no surprises.</p>
-    </details>
-  </div>
+<h2>Why work with me?</h2>
+<p class="sub">Simple communication, clean design, and honest advice about what your project needs.</p>
+<ul class="tick">
+<li>Mobile-first design — tested on phones, tablets and computers</li>
+<li>Fast loading pages with basic SEO setup</li>
+<li>WhatsApp contact button so customers can reach you in one tap</li>
+<li>Clear packages and delivery times — no hidden costs</li>
+<li>I explain everything in simple words before you order</li>
+</ul>
 </section>
 
 <section>
-  <div class="wrap">
-    <div class="cta">
-      <h2>Let’s build your website</h2>
-      <p>Tell me about your business on Fiverr. I will reply with the right package, exact price and delivery time — before you pay anything.</p>
-      <a class="btn btn-primary" href="https://www.fiverr.com/s/p3l2DB8" target="_blank" rel="noopener">Message / Order on Fiverr</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/rasel-sheikh-8b3915456" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-ghost" href="mailto:raselsheikh9523@gmail.com">Email me</a>
-    </div>
-  </div>
+<h2>My Own Project</h2>
+<p class="sub">CineFlix — a live streaming platform I built and maintain myself, with live TV, movies, match schedules and an admin panel.</p>
+<div class="card" style="max-width:560px">
+<img src="assets/cineflix.jpg" alt="CineFlix">
+<div class="in">
+<h3>CineFlix</h3>
+<p>Netflix-style platform with live channels, movies, live scores and premium plans. Personal project, built with React, Node.js and PostgreSQL.</p>
+<a class="go" href="https://cineflix-jade-eta.vercel.app" target="_blank" rel="noopener">Visit CineFlix →</a>
+</div></div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 Rasel Sheikh — Website &amp; Dashboard Builder, Saudi Arabia</span>
-    <span><a href="https://www.fiverr.com/s/p3l2DB8" target="_blank" rel="noopener">Fiverr</a> · <a href="https://www.linkedin.com/in/rasel-sheikh-8b3915456" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:raselsheikh9523@gmail.com">raselsheikh9523@gmail.com</a></span>
-  </div>
-</footer>
+<section class="faq">
+<h2>Questions</h2>
+<p class="sub">Common questions from business owners.</p>
+<details><summary>What do you need from me to start?</summary><p>Your business name, logo if you have one, text, photos, contact details and colors you like. If you don't have everything ready, message me first and I will guide you.</p></details>
+<details><summary>Are domain and hosting included?</summary><p>No, domain and hosting are separate costs. If you already have them, I can help connect your website. If not, I will explain what you need before you buy anything.</p></details>
+<details><summary>Can customers contact me on WhatsApp?</summary><p>Yes. Every website and landing page can include a WhatsApp button so visitors can message you with one tap.</p></details>
+<details><summary>How do I order?</summary><p>Message me on Fiverr with your business details first. We will confirm the right package, price and delivery time, then you place the order safely through Fiverr.</p></details>
+</section>
+
+<section>
+<div class="contact">
+<h2>Let's build your website</h2>
+<p class="sub">Tell me about your business and I will reply with honest advice and a clear price.</p>
+<div class="cta" style="justify-content:center">
+<a class="p" href="https://www.fiverr.com/raselwebstudio6" target="_blank" rel="noopener">Message me on Fiverr</a>
+<a class="s" href="mailto:raselsheikh9523@gmail.com">Email me</a>
+</div>
+</div>
+</section>
+</div>
+
+<footer>© 2026 MD RASEL SHEIKH — Website, Dashboard & Landing Page Builder</footer>
 </body>
 </html>
