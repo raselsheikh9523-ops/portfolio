@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOUNDX — Immersive</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#07090d;color:#eef2f5;font-family:'Segoe UI',system-ui,sans-serif;overflow-x:hidden}
+nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;z-index:10;font-weight:800;letter-spacing:.14em}
+nav a{background:#eef2f5;color:#07090d;padding:10px 22px;border-radius:999px;text-decoration:none;font-size:14px}
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:110px 5vw 60px}
+#contours{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero>*{position:relative;z-index:2}
+.kicker{letter-spacing:.4em;font-size:12px;color:#7fd4ff;text-transform:uppercase;margin-bottom:18px}
+h1{font-size:clamp(52px,11vw,150px);line-height:.92;font-weight:800;letter-spacing:-.02em}
+h1 span{color:#7fd4ff}
+.hero p{max-width:560px;color:#aeb9c2;font-size:19px;line-height:1.65;margin:26px auto}
+.hero img{width:min(620px,92vw);border-radius:28px;box-shadow:0 60px 140px rgba(0,0,0,.7);transition:filter .5s}
+.scroll{margin-top:34px;color:#7fd4ff;font-size:13px;letter-spacing:.3em;text-transform:uppercase;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+.chapters{position:relative}
+.sticky{position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.sticky img{width:min(560px,90vw);border-radius:28px;transition:transform .2s linear,filter .5s}
+.chapter{min-height:100vh;display:flex;align-items:center;padding:0 8vw;position:relative;z-index:2;pointer-events:none}
+.chapter .card{max-width:420px;background:rgba(10,14,20,.78);backdrop-filter:blur(10px);border:1px solid #22303d;border-radius:24px;padding:34px;pointer-events:auto}
+.chapter .no{color:#7fd4ff;font-weight:800;letter-spacing:.25em;font-size:13px;margin-bottom:12px}
+.chapter h2{font-size:clamp(30px,4.5vw,52px);line-height:1.05;margin-bottom:14px}
+.chapter p{color:#aeb9c2;font-size:17px;line-height:1.65}
+.chapter .big{font-size:56px;font-weight:800;color:#7fd4ff;margin-top:16px}
+section{padding:10vh 5vw;position:relative}
+h2.sec{font-size:clamp(34px,6vw,72px);line-height:1;margin-bottom:18px}
+h2.sec span{color:#7fd4ff}
+.lead{color:#aeb9c2;font-size:18px;max-width:600px;line-height:1.65;margin-bottom:36px}
+.compare{position:relative;max-width:860px;margin:0 auto;border-radius:26px;overflow:hidden}
+.compare img{width:100%;display:block}
+.compare .after{position:absolute;inset:0;overflow:hidden}
+.compare .after img{width:100%;height:100%;object-fit:cover;filter:saturate(1.8) hue-rotate(-18deg) brightness(1.12)}
+.compare input{position:absolute;inset:auto 0 22px 0;width:86%;margin:0 7%;accent-color:#7fd4ff;height:6px}
+.tag{position:absolute;top:18px;background:rgba(7,9,13,.75);padding:7px 16px;border-radius:999px;font-weight:800;font-size:13px;letter-spacing:.12em}
+.tag.l{left:18px}.tag.r{right:18px;color:#7fd4ff}
+.config{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;max-width:1040px;margin:0 auto}
+.config img{width:100%;border-radius:26px;transition:filter .5s}
+.swatches{display:flex;gap:14px;margin:24px 0}
+.sw{width:52px;height:52px;border-radius:50%;border:3px solid transparent;cursor:pointer}
+.sw.on{border-color:#7fd4ff}
+.price{display:flex;gap:16px;align-items:baseline;margin:20px 0}
+.price b{font-size:54px;color:#7fd4ff}.price s{color:#77828c;font-size:24px}
+.btn{display:inline-block;background:#22c55e;color:#06240f;font-weight:900;padding:17px 36px;border-radius:999px;text-decoration:none;font-size:18px}
+.order{max-width:620px;margin:0 auto;background:#0d1219;border:1px solid #22303d;border-radius:28px;padding:42px}
+.order h2{font-size:clamp(30px,5vw,48px);text-align:center;margin-bottom:10px}
+.order p{text-align:center;color:#aeb9c2;margin-bottom:24px}
+input[type=text],input[type=tel]{width:100%;padding:16px;border-radius:12px;border:1px solid #22303d;background:#07090d;color:#eef2f5;margin:7px 0;font-size:16px}
+.order button{width:100%;padding:18px;border:none;border-radius:999px;background:#7fd4ff;color:#06202e;font-weight:900;font-size:18px;margin-top:14px}
+footer{text-align:center;color:#77828c;padding:34px;font-size:14px}
+@media(max-width:760px){.config{grid-template-columns:1fr}.chapter{padding:0 5vw;align-items:flex-end;padding-bottom:8vh}}
+</style></head><body>
+<nav><span>SOUNDX</span><a href="#order">Buy — $49</a></nav>
+<div class="hero">
+<canvas id="contours"></canvas>
+<div class="kicker">Wireless · Noise Cancelling · 40H</div>
+<h1>Silence,<br>engineered<br><span>for music.</span></h1>
+<p>Scroll through SOUNDX — the headphones that remove the city and keep the song.</p>
+<img id="heroImg" src="headphones.jpg" alt="SOUNDX headphones">
+<div class="scroll">Scroll ↓</div>
+</div>
+
+<div class="chapters" id="chapters">
+<div class="sticky"><img id="stickyImg" src="headphones.jpg" alt="SOUNDX"></div>
+<div class="chapter"><div class="card"><div class="no">01 — SILENCE</div><h2>The city, removed.</h2><p>Active noise cancelling listens to the street 48,000 times a second and erases it.</p><div class="big">-42dB</div></div></div>
+<div class="chapter"><div class="card"><div class="no">02 — ENDURANCE</div><h2>All week. One charge.</h2><p>Forty hours of play. Ten minutes plugged in gives five more hours.</p><div class="big">40H</div></div></div>
+<div class="chapter"><div class="card"><div class="no">03 — CLARITY</div><h2>Calls that cut through.</h2><p>Your voice stays clear on the busiest street, in the loudest room.</p><div class="big">4 mics</div></div></div>
+</div>
+
+<section>
+<h2 class="sec">Hear the <span>difference.</span></h2>
+<p class="lead">Drag the slider — ordinary sound on the left, SOUNDX on the right.</p>
+<div class="compare">
+<img src="headphones.jpg" alt="Ordinary sound">
+<div class="after" id="after" style="width:50%"><img src="headphones.jpg" alt="SOUNDX sound"></div>
+<span class="tag l">ORDINARY</span><span class="tag r">SOUNDX</span>
+<input type="range" min="0" max="100" value="50" id="slider" aria-label="Compare">
+</div>
+</section>
+
+<section>
+<div class="config">
+<img id="configImg" src="headphones.jpg" alt="Choose your finish">
+<div>
+<h2 class="sec">Choose your <span>finish.</span></h2>
+<p class="lead" id="finishName">Ember Black — the original.</p>
+<div class="swatches">
+<div class="sw on" data-f="none" data-n="Ember Black — the original." style="background:linear-gradient(135deg,#2b2b33,#ff4d00)"></div>
+<div class="sw" data-f="hue-rotate(180deg) saturate(1.3)" data-n="Glacier Blue — cold and calm." style="background:linear-gradient(135deg,#123,#7fd4ff)"></div>
+<div class="sw" data-f="hue-rotate(90deg) saturate(1.4)" data-n="Forest Green — deep and quiet." style="background:linear-gradient(135deg,#0c2b18,#2fbf71)"></div>
+<div class="sw" data-f="grayscale(.7) brightness(1.25)" data-n="Stone Grey — soft and minimal." style="background:linear-gradient(135deg,#555,#cfd4d9)"></div>
+</div>
+<div class="price"><b>$49</b><s>$98</s></div>
+<a class="btn" href="#order">Order on WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section id="order">
+<div class="order">
+<h2>Order today.<br>Pay at your door.</h2>
+<p>Free delivery · Cash on delivery · 7-day replacement</p>
+<input type="text" placeholder="Your name">
+<input type="tel" placeholder="Mobile number">
+<input type="text" placeholder="Full address">
+<button>Confirm Order — $49</button>
+</div>
+</section>
+<footer>Demo landing page by MD RASEL SHEIKH · Product and price are examples</footer>
+<script>
+// Drifting contour lines (canvas)
+const c=document.getElementById('contours'),x=c.getContext('2d');let t=0;
+function size(){c.width=c.offsetWidth;c.height=c.offsetHeight}size();addEventListener('resize',size);
+(function draw(){t+=.008;x.clearRect(0,0,c.width,c.height);
+for(let i=0;i<26;i++){x.beginPath();x.strokeStyle='rgba(127,212,255,'+(0.05+0.012*i)+')';x.lineWidth=1.2;
+for(let px=0;px<=c.width;px+=14){const py=c.height*.55+Math.sin(px*.004+t+i*.35)*46+Math.cos(px*.002-t*.7+i*.2)*30+(i-13)*26;
+px===0?x.moveTo(px,py):x.lineTo(px,py)}x.stroke()}
+requestAnimationFrame(draw)})();
+// Sticky product rotates/scales through chapters
+const ch=document.getElementById('chapters'),si=document.getElementById('stickyImg');
+addEventListener('scroll',()=>{const r=ch.getBoundingClientRect();
+const p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
+si.style.transform='rotate('+(-6+p*12)+'deg) scale('+(0.92+p*0.16)+')'},{passive:true});
+// Comparison slider
+const sl=document.getElementById('slider'),af=document.getElementById('after');
+sl.addEventListener('input',()=>af.style.width=sl.value+'%');
+// Finish configurator
+document.querySelectorAll('.sw').forEach(s=>s.addEventListener('click',()=>{
+document.querySelectorAll('.sw').forEach(o=>o.classList.remove('on'));s.classList.add('on');
+document.getElementById('configImg').style.filter=s.dataset.f;
+document.getElementById('heroImg').style.filter=s.dataset.f;
+si.style.filter=s.dataset.f;
+document.getElementById('finishName').textContent=s.dataset.n;}));
+</script>
+</body></html>
