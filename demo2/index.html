@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NORTHPEAK — Ride The Cold</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;0,900;1,900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ice:#eaf4ff;--ink:#0a1420;--blue:#1e6bff;--cyan:#57e6ff;--orange:#ff5a1f}
+html{scroll-behavior:smooth}
+body{font-family:'Space Grotesk',sans-serif;background:var(--ink);color:var(--ice);overflow-x:hidden}
+h1,h2,h3,.big{font-family:'Archivo',sans-serif;text-transform:uppercase;line-height:.9}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;mix-blend-mode:difference}
+.logo{font-family:'Archivo';font-weight:900;font-size:22px;letter-spacing:.5px}
+.logo span{color:var(--cyan)}
+.navlinks{display:flex;gap:22px;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+@media(max-width:640px){.navlinks{display:none}}
+.hero{min-height:100svh;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:100px 20px 40px;background:radial-gradient(900px 500px at 80% 10%,rgba(87,230,255,.35),transparent 60%),radial-gradient(700px 500px at 10% 90%,rgba(30,107,255,.45),transparent 60%),linear-gradient(180deg,#0d2138,#0a1420)}
+.hero .tag{letter-spacing:4px;font-size:12px;text-transform:uppercase;color:var(--cyan);margin-bottom:14px}
+.hero h1{font-size:clamp(56px,15vw,180px);font-weight:900;font-style:italic}
+.hero h1 .out{color:transparent;-webkit-text-stroke:2px var(--ice)}
+.hero p{max-width:520px;margin:22px 0 28px;font-size:17px;line-height:1.55;color:#c7dcf5}
+.cta{display:inline-block;background:var(--orange);color:#fff;font-family:'Archivo';font-weight:900;text-transform:uppercase;letter-spacing:1px;padding:16px 30px;font-size:15px;transition:.25s;box-shadow:6px 6px 0 var(--blue)}
+.cta:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 var(--blue)}
+.mtn{position:absolute;right:-40px;bottom:0;width:min(70vw,640px);opacity:.5;pointer-events:none}
+.marquee{background:var(--orange);color:#fff;overflow:hidden;padding:12px 0;transform:rotate(-1.2deg) scale(1.02)}
+.marquee div{display:flex;gap:36px;white-space:nowrap;font-family:'Archivo';font-weight:900;font-size:22px;text-transform:uppercase;animation:scroll 16s linear infinite;width:max-content}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:90px 20px;max-width:1200px;margin:auto}
+.kicker{letter-spacing:4px;font-size:12px;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
+h2{font-size:clamp(38px,8vw,84px);font-weight:900;font-style:italic;margin-bottom:18px}
+.lead{color:#c7dcf5;max-width:620px;line-height:1.6;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:44px}
+.card{background:linear-gradient(160deg,#12283f,#0d1c2e);border:1px solid rgba(255,255,255,.12);padding:22px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--cyan)}
+.card .art{height:180px;margin:-22px -22px 18px;position:relative;overflow:hidden}
+.a1{background:linear-gradient(140deg,#57e6ff,#1e6bff 60%,#0a2a66)}
+.a2{background:linear-gradient(140deg,#ff5a1f,#ffb01f 60%,#7a1e00)}
+.a3{background:linear-gradient(140deg,#b8ff57,#0f9d6c 60%,#063d2c)}
+.a4{background:linear-gradient(140deg,#ff57c8,#7a1eff 60%,#2a0066)}
+.art::after{content:"";position:absolute;inset:auto -20% -55% -20%;height:90%;background:rgba(255,255,255,.85);clip-path:polygon(0 100%,28% 20%,45% 55%,62% 10%,100% 100%)}
+.card h3{font-size:24px;margin-bottom:8px}
+.card p{color:#b9d2ee;line-height:1.5;font-size:15px}
+.price{margin-top:16px;font-family:'Archivo';font-weight:900;font-size:20px;color:var(--cyan)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 8px}
+.filters button{background:transparent;color:var(--ice);border:1px solid rgba(255,255,255,.35);padding:10px 18px;font-family:'Archivo';font-weight:700;text-transform:uppercase;letter-spacing:1px;cursor:pointer;font-size:13px}
+.filters button.on{background:var(--ice);color:var(--ink)}
+.squad .card .art{height:210px}
+.role{letter-spacing:3px;font-size:11px;text-transform:uppercase;color:var(--orange);margin-bottom:6px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:44px;text-align:center}
+.stats b{font-family:'Archivo';font-size:52px;font-weight:900;font-style:italic;color:var(--cyan);display:block}
+.stats span{letter-spacing:2px;text-transform:uppercase;font-size:12px;color:#b9d2ee}
+.banner{background:linear-gradient(120deg,var(--blue),#0a2a66);padding:70px 20px;text-align:center}
+.banner h2{margin-bottom:26px}
+footer{padding:44px 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:#8fb0d4;font-size:14px;border-top:1px solid rgba(255,255,255,.12)}
+.reveal{opacity:0;transform:translateY(36px);transition:.8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<nav><div class="logo">NORTH<span>PEAK</span></div>
+<div class="navlinks"><a href="#gear">Gear</a><a href="#squad">Squad</a><a href="#story">Story</a><a href="#join">Join</a></div></nav>
+
+<header class="hero">
+<svg class="mtn" viewBox="0 0 600 320"><path d="M0 320 L180 60 L260 170 L360 20 L600 320 Z" fill="#eaf4ff"/></svg>
+<div class="tag">Winter 2026 Collection — Demo</div>
+<h1>Ride<br><span class="out">The</span> Cold</h1>
+<p>Boards, skis and outerwear built for people who chase first tracks. Bold design, serious engineering, zero boring days.</p>
+<div><a class="cta" href="#gear">Shop The Drop →</a></div>
+</header>
+
+<div class="marquee"><div><span>New Season ✦ Free Shipping ✦ Ride The Cold ✦ New Season ✦ Free Shipping ✦ Ride The Cold ✦&nbsp;</span><span>New Season ✦ Free Shipping ✦ Ride The Cold ✦ New Season ✦ Free Shipping ✦ Ride The Cold ✦&nbsp;</span></div></div>
+
+<section id="gear" class="reveal">
+<div class="kicker">01 — The Gear</div>
+<h2>Built For<br>Deep Days</h2>
+<p class="lead">Every piece is tested by our own riders in real storms before it ever reaches your feet.</p>
+<div class="grid">
+<div class="card"><div class="art a1"></div><h3>Powder Board X1</h3><p>Floats like a boat, turns like a sports car. Our flagship freeride shape.</p><div class="price">$549</div></div>
+<div class="card"><div class="art a2"></div><h3>Summit Skis 108</h3><p>Wide, light and hungry for untracked lines from first chair to last.</p><div class="price">$699</div></div>
+<div class="card"><div class="art a3"></div><h3>Storm Shell Jacket</h3><p>20K waterproof, fully taped, and cut for full-send movement.</p><div class="price">$329</div></div>
+<div class="card"><div class="art a4"></div><h3>Glacier Goggles</h3><p>Photochromic lens that adapts from bluebird to whiteout in seconds.</p><div class="price">$149</div></div>
+</div>
+</section>
+
+<section id="squad" class="squad reveal">
+<div class="kicker">02 — The Squad</div>
+<h2>Meet The<br>Riders</h2>
+<p class="lead">Filter the crew by discipline. These are the humans behind every product test.</p>
+<div class="filters">
+<button class="on" data-f="all">All</button><button data-f="board">Snowboard</button><button data-f="ski">Ski</button><button data-f="film">Film</button>
+</div>
+<div class="grid" id="squadGrid">
+<div class="card" data-cat="board"><div class="art a1"></div><div class="role">Snowboard</div><h3>Aria Khan</h3><p>Big-mountain lines and bigger smiles. 12 seasons chasing powder.</p></div>
+<div class="card" data-cat="ski"><div class="art a2"></div><div class="role">Ski</div><h3>Leo Martins</h3><p>Freeride competitor who treats cliffs like doorsteps.</p></div>
+<div class="card" data-cat="board"><div class="art a3"></div><div class="role">Snowboard</div><h3>Mina Sato</h3><p>Park prodigy, style for days, landings like butter.</p></div>
+<div class="card" data-cat="film"><div class="art a4"></div><div class="role">Film</div><h3>Jonas Weber</h3><p>The eye behind our films. Shoots storms so you feel them.</p></div>
+</div>
+</section>
+
+<section id="story" class="reveal">
+<div class="kicker">03 — The Story</div>
+<h2>Born In<br>The Storm</h2>
+<p class="lead">NORTHPEAK started in a garage with one press, one broken heater and a stubborn idea: gear should be designed by the people who risk their knees on it. Ten winters later, that idea rides on mountains across four continents.</p>
+<div class="stats">
+<div><b>10</b><span>Winters</span></div>
+<div><b>42</b><span>Riders</span></div>
+<div><b>4</b><span>Continents</span></div>
+<div><b>0</b><span>Boring Days</span></div>
+</div>
+</section>
+
+<div class="banner reveal" id="join">
+<div class="kicker">04 — Join Us</div>
+<h2>Your Mountain<br>Is Calling</h2>
+<a class="cta" href="#gear">Explore The Collection →</a>
+</div>
+
+<footer><div>NORTHPEAK — demo website</div><div>Design demo · Not a real store</div></footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.querySelectorAll('#squadGrid .card').forEach(c=>{c.style.display=(b.dataset.f==='all'||c.dataset.cat===b.dataset.f)?'':'none'});
+});
+</script>
+</body>
+</html>
